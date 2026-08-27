@@ -3,34 +3,43 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Política de Privacidade — Oráculo Mãe Celeste</title>
+<meta name="robots" content="index, follow">
+<meta name="description" content="Termos de Uso e Política de Privacidade do Oráculo Mãe Celeste — consultas de tarô e oráculo. Serviço de entretenimento e autoconhecimento. Conformidade com a LGPD.">
+<title>Termos de Uso e Política de Privacidade — Oráculo Mãe Celeste</title>
 <style>
   :root {
     --preto: #0e0e10;
+    --painel: #16161a;
+    --painel-2: #1d1d22;
     --dourado: #c9a24b;
+    --dourado-claro: #e0c078;
     --vinho: #4a1e2b;
     --texto: #e8e4dc;
     --cinza: #b8b2a7;
+    --verde: #3f7d5c;
+    --alerta: #7a4b1e;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body {
     font-family: Georgia, 'Times New Roman', serif;
     background: var(--preto);
     color: var(--texto);
-    line-height: 1.8;
-    padding: 40px 20px;
+    line-height: 1.75;
+    padding: 32px 16px 64px;
   }
   .container {
-    max-width: 800px;
+    max-width: 820px;
     margin: 0 auto;
-    background: #16161a;
-    padding: 50px 45px;
+    background: var(--painel);
+    padding: 44px 40px;
     border: 1px solid var(--vinho);
-    border-radius: 8px;
+    border-radius: 10px;
   }
   h1 {
     color: var(--dourado);
-    font-size: 2em;
+    font-size: 1.9em;
+    line-height: 1.25;
     margin-bottom: 8px;
     text-align: center;
   }
@@ -38,44 +47,222 @@
     text-align: center;
     color: var(--cinza);
     font-style: italic;
-    margin-bottom: 6px;
+    margin-bottom: 4px;
   }
   .atualizado {
     text-align: center;
     color: var(--cinza);
     font-size: 0.9em;
-    margin-bottom: 40px;
+    margin-bottom: 28px;
   }
+  .indice {
+    background: var(--painel-2);
+    border: 1px solid var(--vinho);
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin-bottom: 32px;
+  }
+  .indice strong { color: var(--dourado); display: block; margin-bottom: 8px; }
+  .indice ul { margin: 0; list-style: none; }
+  .indice li { margin-bottom: 4px; }
+  .indice a { color: var(--texto); text-decoration: none; }
+  .indice a:hover { color: var(--dourado-claro); text-decoration: underline; }
   h2 {
     color: var(--dourado);
-    font-size: 1.3em;
-    margin-top: 35px;
+    font-size: 1.28em;
+    margin-top: 34px;
     margin-bottom: 12px;
     border-bottom: 1px solid var(--vinho);
     padding-bottom: 6px;
+    scroll-margin-top: 16px;
+  }
+  h3 {
+    color: var(--dourado-claro);
+    font-size: 1.05em;
+    margin-top: 20px;
+    margin-bottom: 8px;
   }
   p, li { color: var(--texto); margin-bottom: 12px; }
-  ul { margin-left: 25px; margin-bottom: 15px; }
+  ul, ol { margin-left: 24px; margin-bottom: 15px; }
   a { color: var(--dourado); }
+  strong { color: var(--dourado-claro); }
+  .aviso {
+    border-left: 4px solid var(--alerta);
+    background: rgba(122, 75, 30, 0.15);
+    padding: 14px 18px;
+    border-radius: 4px;
+    margin: 18px 0;
+  }
+  .aviso.pix {
+    border-left-color: var(--verde);
+    background: rgba(63, 125, 92, 0.15);
+  }
+  .aviso.idade {
+    border-left-color: var(--dourado);
+    background: rgba(201, 162, 75, 0.12);
+  }
+  .aviso p:last-child { margin-bottom: 0; }
+  .destaque { color: var(--dourado-claro); font-weight: bold; }
+  .placeholder {
+    color: var(--alerta);
+    background: rgba(122, 75, 30, 0.2);
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-style: italic;
+  }
+  /* Bloco de aceite */
+  .aceite {
+    margin-top: 40px;
+    padding: 26px 24px;
+    background: var(--painel-2);
+    border: 1px solid var(--dourado);
+    border-radius: 10px;
+  }
+  .aceite h2 { margin-top: 0; border-bottom: none; text-align: center; }
+  .checkbox-linha {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 16px 0 22px;
+  }
+  .checkbox-linha input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    margin-top: 2px;
+    accent-color: var(--dourado);
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .checkbox-linha label { cursor: pointer; margin: 0; }
+  .botao-aceitar {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    font-family: Georgia, serif;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: var(--preto);
+    background: var(--dourado);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: opacity 0.2s, background 0.2s;
+  }
+  .botao-aceitar:disabled {
+    background: #4a453b;
+    color: #8a857b;
+    cursor: not-allowed;
+  }
+  .botao-aceitar:not(:disabled):hover { background: var(--dourado-claro); }
+  .confirmacao {
+    display: none;
+    margin-top: 18px;
+    padding: 14px 18px;
+    border-radius: 6px;
+    background: rgba(63, 125, 92, 0.18);
+    border: 1px solid var(--verde);
+    text-align: center;
+  }
   .rodape {
-    margin-top: 45px;
+    margin-top: 46px;
     padding-top: 20px;
     border-top: 1px solid var(--vinho);
     text-align: center;
     color: var(--cinza);
     font-size: 0.85em;
   }
+  @media (max-width: 600px) {
+    body { padding: 20px 10px 48px; }
+    .container { padding: 30px 20px; border-radius: 8px; }
+    h1 { font-size: 1.55em; }
+    h2 { font-size: 1.15em; }
+    .indice { padding: 14px 16px; }
+    .aceite { padding: 20px 16px; }
+  }
 </style>
 </head>
 <body>
 <div class="container">
-  <h1>Política de Privacidade</h1>
+
+  <h1>Termos de Uso e Política de Privacidade</h1>
   <p class="subtitulo">Oráculo Mãe Celeste · Consultas de Tarô e Oráculo</p>
-  <p class="atualizado">Última atualização: 16 de julho de 2026</p>
+  <p class="atualizado">Última atualização: 27 de agosto de 2026</p>
 
-  <p>Esta Política de Privacidade descreve como o <strong>Oráculo Mãe Celeste</strong> ("nós") coleta, utiliza, armazena e protege os dados pessoais dos usuários ("você") que interagem com nossos serviços de consulta de tarô e oráculo, inclusive por meio do WhatsApp. Estamos em conformidade com a Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD).</p>
+  <div class="aviso idade">
+    <p><span class="destaque">Serviço de entretenimento, autoconhecimento e reflexão.</span> As consultas de tarô e oráculo têm finalidade recreativa e reflexiva e <strong>não substituem</strong> aconselhamento médico, psicológico, jurídico ou financeiro. <strong>Uso exclusivo para maiores de 18 anos.</strong></p>
+  </div>
 
-  <h2>1. Quais dados coletamos</h2>
+  <nav class="indice" aria-label="Índice">
+    <strong>Índice</strong>
+    <ul>
+      <li><a href="#natureza">1. Natureza do serviço</a></li>
+      <li><a href="#idade">2. Requisito de idade (18+)</a></li>
+      <li><a href="#pagamento-pix">3. Pagamento via PIX</a></li>
+      <li><a href="#reembolso">4. Cancelamento, reembolso e estorno (CDC)</a></li>
+      <li><a href="#whatsapp">5. Comunicação e consentimento via WhatsApp</a></li>
+      <li><a href="#responsabilidade">6. Limitação de responsabilidade e avisos</a></li>
+      <li><a href="#privacidade">7. Política de Privacidade (LGPD)</a></li>
+      <li><a href="#contato">8. Contato</a></li>
+    </ul>
+  </nav>
+
+  <p>Estes Termos de Uso e esta Política de Privacidade regem a contratação e o uso dos serviços de consulta de tarô e oráculo oferecidos pelo <strong>Oráculo Mãe Celeste</strong> ("nós"), inclusive por meio do WhatsApp. Ao contratar uma consulta e/ou clicar em <strong>"Aceitar e Continuar"</strong>, você ("você" ou "cliente") declara ter lido, compreendido e concordado integralmente com as condições abaixo.</p>
+
+  <!-- ====================== TERMOS DE USO ====================== -->
+
+  <h2 id="natureza">1. Natureza do serviço</h2>
+  <p>O Oráculo Mãe Celeste oferece consultas de tarô e oráculo com finalidade de <strong>entretenimento, autoconhecimento e reflexão pessoal</strong>. As leituras e mensagens transmitidas são interpretações simbólicas e subjetivas, destinadas a estimular a reflexão do cliente sobre sua própria vida.</p>
+  <p>As consultas <strong>não constituem</strong> e <strong>não substituem</strong> qualquer forma de aconselhamento ou tratamento médico, psicológico, psiquiátrico, jurídico, financeiro, contábil ou profissional de qualquer natureza. Nenhuma informação obtida na consulta deve ser tomada como previsão garantida de fatos futuros nem como recomendação técnica.</p>
+
+  <h2 id="idade">2. Requisito de idade (18+)</h2>
+  <div class="aviso idade">
+    <p>Os serviços destinam-se <span class="destaque">exclusivamente a pessoas maiores de 18 (dezoito) anos</span>. Ao contratar, você declara ser maior de idade e plenamente capaz. Não coletamos intencionalmente dados de menores de idade; caso identifiquemos, os dados serão eliminados.</p>
+  </div>
+
+  <h2 id="pagamento-pix">3. Pagamento via PIX</h2>
+  <p>As consultas são pagas por meio de <strong>PIX</strong>. Após a realização do pagamento:</p>
+  <ul>
+    <li>A <strong>confirmação é automática</strong>, processada pela instituição financeira/gateway assim que a transação é liquidada;</li>
+    <li>O <strong>serviço tem início após a confirmação do pagamento</strong>, com o encaminhamento e/ou realização da consulta contratada;</li>
+    <li>O valor, a descrição e as condições da consulta são apresentados ao cliente <strong>antes</strong> da confirmação do pagamento.</li>
+  </ul>
+  <div class="aviso pix">
+    <p><span class="destaque">Segurança do Pix:</span> Os bancos reforçaram a segurança do Pix. Para sua proteção, confira sempre os dados do recebedor antes de concluir o pagamento e <strong>nunca</strong> compartilhe senhas, códigos de acesso ou dados bancários com terceiros. O Oráculo Mãe Celeste jamais solicitará sua senha.</p>
+  </div>
+
+  <h2 id="reembolso">4. Cancelamento, reembolso e estorno</h2>
+  <h3>4.1. Direito de arrependimento (Art. 49 do CDC)</h3>
+  <p>Nos termos do <strong>art. 49 do Código de Defesa do Consumidor</strong> (Lei nº 8.078/1990), nas contratações realizadas fora do estabelecimento comercial, o consumidor pode desistir do contrato no prazo de <strong>7 (sete) dias</strong> a contar da contratação, <strong>desde que o serviço ainda não tenha sido prestado ou iniciado</strong>.</p>
+  <h3>4.2. Serviço já prestado — não cabe reembolso nem estorno</h3>
+  <p>A consulta é um <strong>serviço de execução imediata e personalizado</strong>. Uma vez que a leitura/consulta tenha sido <strong>entregue ou iniciada</strong>, o serviço considera-se <strong>integralmente prestado</strong>, esgotando seu objeto. A partir desse momento, <strong>não cabe reembolso, devolução ou estorno</strong> do valor pago, por se tratar de serviço já consumado e de caráter personalíssimo.</p>
+  <div class="aviso">
+    <p>A solicitação de estorno/<em>chargeback</em> junto ao banco ou operadora após a entrega da consulta, sem fundamento legal, caracteriza <strong>estorno indevido</strong>. Nesses casos, poderão ser adotadas as medidas administrativas e legais cabíveis para comprovar a efetiva prestação do serviço.</p>
+  </div>
+
+  <h2 id="whatsapp">5. Comunicação e consentimento via WhatsApp</h2>
+  <p>O atendimento e a entrega das consultas podem ocorrer pelo <strong>WhatsApp</strong>. Ao contratar o serviço e aceitar estes termos:</p>
+  <ul>
+    <li>Você <strong>consente expressamente</strong> em receber, pelo WhatsApp, mensagens <strong>relacionadas ao serviço contratado</strong> — confirmações, orientações, envio da consulta e suporte ao atendimento;</li>
+    <li>Você reconhece que <strong>o contato é iniciado por você</strong>, cliente, ao nos procurar para contratar ou tirar dúvidas. Não enviamos mensagens não solicitadas;</li>
+    <li>Você pode, <strong>a qualquer momento e sem custo</strong>, solicitar a interrupção do envio de mensagens (<strong>opt-out</strong>), bastando responder <span class="destaque">"SAIR"</span> ou "PARAR" na conversa, ou informar sua vontade ao atendimento. Sua solicitação será atendida com a maior brevidade possível.</li>
+  </ul>
+  <p>As comunicações seguem as políticas da plataforma WhatsApp/Meta e destinam-se exclusivamente à finalidade do serviço contratado. Não utilizamos o canal para <em>spam</em> ou para finalidades alheias à consulta.</p>
+
+  <h2 id="responsabilidade">6. Limitação de responsabilidade e avisos</h2>
+  <p>Considerando a natureza de <strong>entretenimento, autoconhecimento e reflexão</strong> do serviço:</p>
+  <ul>
+    <li>As <strong>decisões</strong> tomadas pelo cliente a partir das consultas são de sua <strong>exclusiva e inteira responsabilidade</strong>;</li>
+    <li>Não garantimos resultados, previsões ou a concretização de qualquer evento futuro;</li>
+    <li>Em questões de <strong>saúde física ou mental</strong>, procure sempre um profissional habilitado. Em situação de crise ou emergência, busque atendimento médico ou os serviços de apoio competentes;</li>
+    <li>Na máxima extensão permitida pela legislação, nossa responsabilidade limita-se ao valor efetivamente pago pela consulta contratada.</li>
+  </ul>
+
+  <!-- ====================== POLÍTICA DE PRIVACIDADE ====================== -->
+
+  <h2 id="privacidade">7. Política de Privacidade (LGPD)</h2>
+  <p>Esta seção descreve como o <strong>Oráculo Mãe Celeste</strong> coleta, utiliza, armazena e protege os dados pessoais dos usuários que interagem com nossos serviços, inclusive por meio do WhatsApp. Estamos em conformidade com a <strong>Lei nº 13.709/2018 — Lei Geral de Proteção de Dados Pessoais (LGPD)</strong>. Esta Política de Privacidade está permanentemente disponível e acessível nesta página.</p>
+
+  <h3>7.1. Quais dados coletamos</h3>
   <p>Ao entrar em contato conosco, podemos coletar:</p>
   <ul>
     <li>Número de telefone e nome de exibição do WhatsApp;</li>
@@ -84,40 +271,89 @@
     <li>Dados de pagamento processados por gateways de pagamento parceiros (não armazenamos dados completos de cartão).</li>
   </ul>
 
-  <h2>2. Como usamos seus dados</h2>
+  <h3>7.2. Como usamos seus dados</h3>
   <p>Utilizamos seus dados exclusivamente para:</p>
   <ul>
     <li>Realizar e entregar as consultas solicitadas;</li>
     <li>Responder às suas mensagens e prestar atendimento;</li>
     <li>Processar pagamentos das consultas contratadas;</li>
+    <li>Enviar, pelo WhatsApp, comunicações relacionadas ao serviço contratado, conforme consentimento descrito na seção 5;</li>
     <li>Melhorar a qualidade do nosso atendimento.</li>
   </ul>
 
-  <h2>3. Compartilhamento de dados</h2>
+  <h3>7.3. Base legal do tratamento</h3>
+  <p>O tratamento dos seus dados fundamenta-se, conforme o caso, no <strong>consentimento</strong> fornecido por você, na <strong>execução do contrato</strong> de prestação de serviço, no <strong>cumprimento de obrigação legal ou regulatória</strong> e no <strong>legítimo interesse</strong>, sempre nos limites da LGPD.</p>
+
+  <h3>7.4. Compartilhamento de dados</h3>
   <p>Não vendemos nem alugamos seus dados pessoais. Seus dados podem ser compartilhados apenas com prestadores de serviço estritamente necessários à operação (como gateways de pagamento e a plataforma de mensagens WhatsApp/Meta), sempre nos limites da finalidade descrita nesta política e da legislação aplicável.</p>
 
-  <h2>4. Armazenamento e segurança</h2>
+  <h3>7.5. Armazenamento e segurança</h3>
   <p>Seus dados são armazenados em ambiente seguro e controlado, com acesso restrito. Adotamos medidas técnicas e organizacionais para proteger suas informações contra acesso não autorizado, perda ou divulgação indevida.</p>
 
-  <h2>5. Seus direitos</h2>
-  <p>Nos termos da LGPD, você tem o direito de acessar, corrigir, atualizar ou solicitar a exclusão dos seus dados pessoais, bem como revogar o consentimento a qualquer momento. Para exercer esses direitos, entre em contato conosco pelos canais indicados abaixo.</p>
+  <h3>7.6. Seus direitos</h3>
+  <p>Nos termos da LGPD, você tem o direito de acessar, corrigir, atualizar ou solicitar a exclusão dos seus dados pessoais, bem como revogar o consentimento a qualquer momento. Para exercer esses direitos, entre em contato conosco pelos canais indicados na seção de Contato.</p>
 
-  <h2>6. Retenção de dados</h2>
+  <h3>7.7. Retenção de dados</h3>
   <p>Mantemos seus dados apenas pelo tempo necessário para cumprir as finalidades descritas nesta política ou conforme exigido por obrigações legais. Após esse período, os dados são eliminados de forma segura.</p>
 
-  <h2>7. Consultas espirituais — aviso</h2>
+  <h3>7.8. Consultas espirituais — aviso</h3>
   <p>Nossas consultas de tarô e oráculo têm finalidade de orientação, reflexão e entretenimento. Não substituem aconselhamento médico, psicológico, jurídico ou financeiro profissional.</p>
 
-  <h2>8. Alterações nesta política</h2>
+  <h3>7.9. Alterações nesta política</h3>
   <p>Esta Política de Privacidade pode ser atualizada periodicamente. A versão vigente estará sempre disponível nesta página, com a data de atualização indicada no topo.</p>
 
-  <h2>9. Contato</h2>
-  <p>Em caso de dúvidas sobre esta Política de Privacidade ou sobre o tratamento dos seus dados pessoais, entre em contato conosco através do nosso site <a href="https://maeceleste.com.br">maeceleste.com.br</a> ou pelo WhatsApp de atendimento.</p>
+  <!-- ====================== CONTATO ====================== -->
+
+  <h2 id="contato">8. Contato</h2>
+  <p>Em caso de dúvidas sobre estes Termos de Uso, sobre esta Política de Privacidade ou sobre o tratamento dos seus dados pessoais, entre em contato conosco:</p>
+  <ul>
+    <li><strong>Site:</strong> <a href="https://maeceleste.com.br">maeceleste.com.br</a></li>
+    <li><strong>WhatsApp de atendimento:</strong> canal oficial de atendimento do Oráculo Mãe Celeste</li>
+    <li><strong>Razão social / CNPJ:</strong> <span class="placeholder">[preencher — não incluído para não inventar dados]</span></li>
+    <li><strong>Endereço:</strong> <span class="placeholder">[preencher]</span></li>
+    <li><strong>E-mail:</strong> <span class="placeholder">[preencher]</span></li>
+    <li><strong>Instagram:</strong> <span class="placeholder">[preencher]</span></li>
+  </ul>
+
+  <!-- ====================== ACEITE ====================== -->
+
+  <div class="aceite">
+    <h2>Aceite dos Termos</h2>
+    <p style="text-align:center;">Para prosseguir com o pagamento, leia e aceite os termos acima.</p>
+    <div class="checkbox-linha">
+      <input type="checkbox" id="chk-aceite" aria-describedby="txt-aceite">
+      <label id="txt-aceite" for="chk-aceite">Declaro que sou <strong>maior de 18 anos</strong>, li e concordo com os <strong>Termos de Uso</strong> e a <strong>Política de Privacidade</strong>, incluindo a política de reembolso e o consentimento para comunicação via WhatsApp.</label>
+    </div>
+    <button type="button" class="botao-aceitar" id="btn-aceitar" disabled>Aceitar e Continuar</button>
+    <div class="confirmacao" id="confirmacao">
+      <p style="margin:0;"><span class="destaque">Termos aceitos.</span> Você já pode prosseguir para o pagamento via PIX.</p>
+    </div>
+  </div>
 
   <div class="rodape">
     © 2026 Oráculo Mãe Celeste · Todos os direitos reservados<br>
     Consulta confidencial e privada
   </div>
 </div>
+
+<script>
+  (function () {
+    var chk = document.getElementById('chk-aceite');
+    var btn = document.getElementById('btn-aceitar');
+    var confirmacao = document.getElementById('confirmacao');
+
+    chk.addEventListener('change', function () {
+      btn.disabled = !chk.checked;
+    });
+
+    btn.addEventListener('click', function () {
+      if (!chk.checked) return;
+      confirmacao.style.display = 'block';
+      confirmacao.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      // Integração: substitua a linha abaixo pelo redirecionamento/gatilho do seu checkout PIX.
+      // Ex.: window.location.href = 'URL_DO_CHECKOUT_PIX';
+    });
+  })();
+</script>
 </body>
 </html>
